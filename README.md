@@ -69,3 +69,23 @@ para evitar filas, ahorrar tiempo y mejorar mi experiencia con los servicios de 
 
 ### Requisitos Funcionales
 
+**RF-01 (Autenticación):**
+El sistema debe permitir el registro e inicio de sesión mediante correo electrónico y contraseña.
+
+**RF-02 (Gestión de Citas):**
+El sistema debe permitir consultar disponibilidad médica y reservar citas en tiempo real.
+
+**RF-03 (Gestión de Trámites):**
+El sistema debe permitir registrar solicitudes de trámites administrativos y hacer seguimiento a su estado.
+
+**RF-04 (Domicilio de Medicamentos):**
+El sistema debe permitir solicitar medicamentos a domicilio ingresando dirección y datos de contacto.
+
+**RF-05 (Carga de Documentos):**
+El sistema debe permitir adjuntar documentos como fórmulas médicas.
+
+**RF-06 (Notificaciones):**
+El sistema debe enviar notificaciones push o correos electrónicos sobre confirmación de citas, estado del trámite y envío de medicamentos.
+
+**RF-07 (Base de Datos):**
+El sistema debe almacenar información de usuarios, citas, trámites y solicitudes de medicamentos en una base de datos.
