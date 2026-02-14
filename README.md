@@ -48,11 +48,23 @@ Enlace excel con resultados [Resultados en .xlsx](https://docs.google.com/spread
 ## **Sección B: Definición de Requisitos (Definition)**
 
 ### Historia de Usuario
-
+Como paciente de una eps que pierde tiempo en sus tramites,
+quiero agendar citas, realizar trámites administrativos y solicitar medicamentos a domicilio desde una aplicación,
+para evitar filas, ahorrar tiempo y mejorar mi experiencia con los servicios de salud.
 
 
 ### Criterios de Aceptación
+1. El sistema debe permitir agendar citas médicas en línea.
 
+2. El usuario debe poder solicitar medicamentos a domicilio y si es necesario permitiendo adjuntar formula medica.
+
+3. El sistema debe permitir realizar trámites sin necesidad de desplazarse físicamente.
+
+4. El usuario debe recibir notificaciones sobre el estado de su trámite o entrega.
+
+5. El tiempo de carga de la aplicación no debe superar los 4 segundos.
+
+6. La aplicación debe ser responsiva y funcionar en dispositivos móviles.
 
 
 ### Requisitos Funcionales
